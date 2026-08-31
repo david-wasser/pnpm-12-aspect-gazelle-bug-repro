@@ -1,0 +1,42 @@
+pkg/package.json
+  s_704f011dc3deb2::t_b72a4bebceb7d0 1-4
+.gitignore
+  s_704f011dc3deb2::t_d7b044ffec916f 1-3
+  s_704f011dc3deb2::t_a33d96fc5456d8 4
+BUILD.bazel
+  s_704f011dc3deb2::t_1435dc49e48b30 1-9
+pnpm-workspace.yaml
+  s_704f011dc3deb2::t_b9cac7a1641a32 1-2
+README.md
+  s_704f011dc3deb2::t_199882dd27f79a 1-76
+pnpm-lock.yaml
+  s_704f011dc3deb2::t_352a16924c70ac 1-17
+.bazelrc
+  s_704f011dc3deb2::t_9a2a54506bfddd 1
+pkg/src/index.ts
+  s_704f011dc3deb2::t_1b014a58063565 1
+package.json
+  s_704f011dc3deb2::t_a7b2f8fea8d5c4 1-5
+single-document/pnpm-lock.yaml
+  s_704f011dc3deb2::t_6b065045cc3702 1-7
+MODULE.bazel
+  s_704f011dc3deb2::t_da51a5d8aec92d 1
+.bazelversion
+  s_704f011dc3deb2::t_1a661a27976d37 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "2730b837413876b7746d9e8879cf804293b3c5c8",
+  "prompts": {},
+  "sessions": {
+    "s_704f011dc3deb2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d3ca723e-3001-42b7-97f9-d6d56dc49b38",
+        "model": "claude-opus-5"
+      },
+      "human_author": "david-wasser <david.wasser@vanta.com>"
+    }
+  }
+}
