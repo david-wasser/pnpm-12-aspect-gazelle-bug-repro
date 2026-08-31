@@ -1,0 +1,45 @@
+.bazelrc
+  s_704f011dc3deb2::t_9a2a54506bfddd 1
+.bazelversion
+  s_704f011dc3deb2::t_1a661a27976d37 1
+.gitignore
+  s_704f011dc3deb2::t_d7b044ffec916f 1-3
+BUILD.bazel
+  s_704f011dc3deb2::t_1435dc49e48b30 1-9
+MODULE.bazel
+  s_704f011dc3deb2::t_da51a5d8aec92d 1
+MODULE.bazel.lock
+  s_704f011dc3deb2::t_3d307264e68a73 1-501
+README.md
+  s_704f011dc3deb2::t_199882dd27f79a 1-76
+package.json
+  s_704f011dc3deb2::t_a7b2f8fea8d5c4 1-5
+pkg/package.json
+  s_704f011dc3deb2::t_b72a4bebceb7d0 1-4
+pkg/src/BUILD.bazel
+  s_704f011dc3deb2::t_09bda334d3b740 1-6
+pkg/src/index.ts
+  s_704f011dc3deb2::t_1b014a58063565 1
+pnpm-lock.yaml
+  s_704f011dc3deb2::t_352a16924c70ac 1-17
+pnpm-workspace.yaml
+  s_704f011dc3deb2::t_b9cac7a1641a32 1-2
+single-document/pnpm-lock.yaml
+  s_704f011dc3deb2::t_6b065045cc3702 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "a131cbe539605822e634e5b58e101325994a6421",
+  "prompts": {},
+  "sessions": {
+    "s_704f011dc3deb2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d3ca723e-3001-42b7-97f9-d6d56dc49b38",
+        "model": "claude-opus-5"
+      },
+      "human_author": "david-wasser <david.wasser@vanta.com>"
+    }
+  }
+}
